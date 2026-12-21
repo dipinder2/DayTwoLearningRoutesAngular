@@ -5,7 +5,8 @@ import { About } from './components/about/about';
 export const routes: Routes = [
     {path: '', component: Home},
     {path: 'about', component: About},
-    {path: '**', redirectTo: '', pathMatch: 'full'},
+    {path: '**', redirectTo: ''},
 
     
 ];
+    
